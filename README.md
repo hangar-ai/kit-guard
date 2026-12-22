@@ -206,8 +206,8 @@ this repository. CI takes them from the Hangar tag the manifest's `hangar` names
 
 - the permissions, the route and the variable the hook relies on are in the docs, when the docs are around
 
-`native/` is the native tab (a crate, `cdylib` and `rlib`, on the SDK of
-[hangar-ai/hangar](https://github.com/hangar-ai/hangar) at the commit `native/Cargo.lock` pins).
+`native/` is the native tab (a crate, `cdylib` and `rlib`, on
+[the kit SDK](https://github.com/hangar-ai/kit-sdk) at the commit `native/Cargo.lock` pins).
 `scripts/build-native.sh` builds it to `tabs/guard.wasm` (`rustup target add wasm32-unknown-unknown`
 once; `rust-toolchain.toml` pins the compiler). Hangar runs the module a kit ships and never builds one,
 so it is committed with the source that makes it, in the same commit. The build does not depend on where
